@@ -1,0 +1,192 @@
+/* --- General Styles --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #c7c7d1;
+}
+
+/* --- Navigation Styling --- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #2c3e50;
+    color: rgb(252, 250, 250);
+    padding: 3rem 5%;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li {
+    margin-left: 20px;
+}
+
+.nav-links a {
+    color: rgb(255, 253, 253);
+    text-decoration: none;
+}
+
+/* --- Hero Styling --- */
+.hero-shop {
+    background: #374a5d;
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero-shop h1 {
+    font-size: 5em;
+}
+
+.shop-btn {
+    display: inline-block;
+    background: #e74c3c;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    margin-top: 20px;
+    border-radius: 5px;
+}
+
+/* --- Product Grid (Mandatory Responsive) --- */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* Responsive */
+    gap: 20px;
+    padding: 40px 5%;
+}
+
+.product-card {
+    background: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.product-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+}
+
+.price {
+    color: #e74c3c;
+    font-weight: bold;
+    font-size: 1.2rem;
+    margin: 10px 0;
+}
+
+/* --- Discount Banner --- */
+.discount-banner {
+    background: #f1c40f;
+    text-align: center;
+    padding: 30px;
+    font-weight: bold;
+}
+
+/* --- Footer --- */
+footer {
+    text-align: center;
+    padding: 40px;
+    background: #2c3e50;
+    color: white;
+}
+/* --- General Transitions --- */
+* {
+    transition: all 0.3s ease; /* Makes all changes smooth */
+}
+
+/* --- Sticky & Interactive Navbar --- */
+.main-header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: #fff;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.nav-links a:hover {
+    color: #e74c3c;
+    border-bottom: 2px solid #e74c3c;
+    padding-bottom: 5px;
+}
+
+/* --- Button Interaction --- */
+.shop-btn {
+    background: #e74c3c;
+    padding: 15px 30px;
+    border-radius: 50px;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.shop-btn:hover {
+    background: #c0392b;
+    letter-spacing: 2px; /* Text stretches slightly */
+    box-shadow: 0 5px 15px rgba(231, 76, 60, 0.4);
+}
+
+/* --- Product Card Interactions --- */
+.product-card {
+    background: #fff;
+    border-radius: 15px;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.product-card:hover {
+    transform: translateY(-10px); /* Card lifts up */
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+}
+
+/* Image Zoom Effect */
+.img-container {
+    position: relative;
+    overflow: hidden;
+}
+
+.product-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.product-card:hover img {
+    transform: scale(1.1); /* Image zooms in inside the card */
+}
+
+/* Overlay Effect */
+.overlay {
+    position: absolute;
+    bottom: -50px; /* Hidden initially */
+    left: 0;
+    width: 100%;
+    background: rgba(44, 62, 80, 0.8);
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+}
+
+.product-card:hover .overlay {
+    bottom: 0; /* Slides up on hover */
+}
+
+/* --- Offer Pulse Animation --- */
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+.discount-banner h2 {
+    animation: pulse 2s infinite; /* The discount text "beats" like a heart */
+}
